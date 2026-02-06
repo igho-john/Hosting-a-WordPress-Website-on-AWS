@@ -216,10 +216,3 @@ sudo service httpd restart
 - **Cost-Effective**: Pay only for resources used, with auto-scaling optimizing costs
 - **Maintainability**: Centralized file storage with EFS and managed database with RDS
 
-## License
-
-This project is open source and available for educational and commercial purposes.
-
----
-
-For questions or contributions, please refer to the repository's issues and pull request sections.
